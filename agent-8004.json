@@ -1,1 +1,26 @@
-{"description":"Freelancer payout agent on Celo: takes a client's USDT, converts it to a local stablecoin (cNGN, IDRX, wBRL, wARS, wMXN, wCOP) on Textile FX, and pays the freelancer on Celo mainnet. Every transaction carries an ERC-8021 attribution tag.","name":"CorridorPay","registrations":[],"services":[{"endpoint":"https://github.com/myyy222/corridorpay#usage","name":"payout","type":"web"},{"endpoint":"0xAB0056ab3f2666a9Fe9D29C343d0b0B0C1380902","name":"wallet","type":"wallet"}],"x402Support":false}
+{
+  "description": "Freelancer payout agent on Celo: takes a client's USDT, converts it to a local stablecoin (cNGN, IDRX, wBRL, wARS, wMXN, wCOP) on Textile FX, and pays the freelancer on Celo mainnet. Every transaction carries an ERC-8021 attribution tag.",
+  "name": "CorridorPay",
+  "registrations": [
+    {
+      "agentId": 10309,
+      "chainId": 42220,
+      "registry": "0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+      "tx": "https://celoscan.io/tx/0xcf1e5bd84095ca18fdc5324927e92d86e5486a9557c494c1fc3c985d442e3d8d",
+      "uri": "https://github.com/myyy222/corridorpay/blob/master/agent-8004.json"
+    }
+  ],
+  "services": [
+    {
+      "endpoint": "https://github.com/myyy222/corridorpay#usage",
+      "name": "payout",
+      "type": "web"
+    },
+    {
+      "endpoint": "0xAB0056ab3f2666a9Fe9D29C343d0b0B0C1380902",
+      "name": "wallet",
+      "type": "wallet"
+    }
+  ],
+  "x402Support": false
+}
